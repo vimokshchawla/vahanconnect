@@ -25,9 +25,9 @@
     </a>
     <nav class="tabs" aria-label="Sections">
       <button data-view="home" id="tab-home" data-i18n="nav.home">Home</button>
+      <button type="button" data-scroll="how">How it works</button>
       <button data-view="find" id="tab-find" data-i18n="nav.find">Find trucks</button>
       <button data-view="post" id="tab-post" data-i18n="nav.post">Post a load</button>
-      <button type="button" data-scroll="how">How it works</button>
       <button data-view="owner" id="tab-owner"><span data-i18n="nav.owner">For owners</span> <span class="count" id="req-count" hidden></span></button>
     </nav>
     <div class="head-ctrls">
@@ -55,7 +55,7 @@
             <div class="u-field"><label for="h-from" class="sr-only" data-i18n="f.pickup">Pickup city</label><select id="h-from" aria-label="Pickup city"></select></div>
             <div class="u-field"><label for="h-to" class="sr-only" data-i18n="f.drop">Drop city</label><select id="h-to" aria-label="Drop city"></select></div>
           </div>
-          <div class="u-field u-weight"><label for="h-weight" data-i18n="f.weight">Load weight (t)</label><input type="number" id="h-weight" min="0.1" max="40" step="any" inputmode="decimal"></div>
+          <div class="u-field u-weight"><label for="h-weight" data-i18n="f.weight">Load weight (Tons)</label><input type="number" id="h-weight" min="0.1" max="40" step="any" inputmode="decimal"></div>
           <div class="u-actions"><button class="btn primary u-cta" type="submit" data-i18n="home.see">See trucks</button><button class="btn ghost" type="button" data-go="post" data-i18n="cta.post">Post a load</button></div>
           <p class="sim-note">Illustrative prototype data. Live activity, payments and tracking are simulated. <button type="button" class="linkbtn" data-sim-open>What is simulated?</button></p>
         </form>
@@ -85,9 +85,9 @@
         <article class="ben"><h3>Demand side</h3><p>We are targeting small businesses, manufacturers, wholesalers and traders.</p></article></div>
       <h3 class="mkt-h">We divide the market into three levels</h3>
       <div class="mkt">
-        <article><b>TAM</b><strong class="mkt-n">₹14.8 lakh crore</strong><span>The overall road freight market in India.</span><small>Project estimate for 2025; source to be confirmed.</small></article>
-        <article><b>SAM</b><strong class="mkt-n">≈ ₹2,650 crore</strong><span>The part of the market we can serve through our digital freight platform.</span><small>India digital freight brokerage, 2025, platform and brokerage revenue (Ken Research): US$ 276 million at about ₹96 per US$.</small></article>
-        <article><b>SOM</b><strong class="mkt-n">₹60 lakh / month</strong><span>The initial market we aim to capture through our pilot route.</span><small>Pilot assumption: 100 bookings/day × ₹2,000 × 30 days (gross booking value).</small></article></div></section>
+        <article><b>TAM</b><strong class="mkt-n">≈ ₹4,200 crore <em class="mkt-u">(~US$ 500M)</em></strong><span>All commercial truck operators and B2B shippers across India paying for route-discovery software and logistics ads.</span><small><b class="mkt-k">Supply:</b> 3.5M truck operators × ₹6,000/yr (₹500/mo) blended subscription = ₹2,100 Cr<br><b class="mkt-k">Demand + ads:</b> ~1.5M active SME shippers × ₹6,000/yr + ecosystem ads (fuel, insurance, tyres, GPS) = ₹2,100 Cr</small></article>
+        <article><b>SAM</b><strong class="mkt-n">≈ ₹1,050 crore <em class="mkt-u">(~US$ 125M)</em></strong><span>Digitally active small and medium fleet owners (1–5 trucks) and regional SMEs on major inter-state freight corridors.</span><small><b class="mkt-k">Supply (~25% of TAM):</b> ~875,000 smartphone-enabled small fleet operators on key trunk routes × ₹6,000/yr = ₹525 Cr<br><b class="mkt-k">Demand + ads:</b> ~450,000 regional traders and manufacturers × ₹6,000/yr + targeted corridor ad spend = ₹525 Cr</small></article>
+        <article><b>SOM</b><strong class="mkt-n">₹1.35 – 5.0 crore <em class="mkt-u">(Year 4 target)</em></strong><span>Realistic Year 3–4 revenue capture based on our operational scale and marketing budget.</span><small><b class="mkt-k">Baseline (Year 4):</b> ₹1.353 Cr (₹135.3 lakh) revenue at 343 daily bookings, as in our financial projections.</small></article></div></section>
 
     <section class="about-band" id="about"><div class="ab-in">
       <div class="ab-left"><p class="eyebrow">About us</p><h2 class="sh">Built to fill the empty miles</h2>
@@ -117,7 +117,7 @@
           </div>
           <div class="trip-row">
             <div class="wf"><label for="q-date" data-i18n="f.date">Pickup date</label><input type="date" id="q-date"></div>
-            <div class="wf"><label for="q-weight" data-i18n="f.weight">Load weight (t)</label><input type="number" id="q-weight" min="0.1" max="40" step="any" inputmode="decimal"></div>
+            <div class="wf"><label for="q-weight" data-i18n="f.weight">Load weight (Tons)</label><input type="number" id="q-weight" min="0.1" max="40" step="any" inputmode="decimal"></div>
           </div>
           <details class="more" id="more">
             <summary data-i18n="find.more">Truck type and more options</summary>
@@ -166,7 +166,7 @@
         </div>
         <div class="two">
           <div class="wf"><label for="p-date" data-i18n="f.date">Pickup date</label><input type="date" id="p-date" aria-describedby="e-date"><span class="err" id="e-date"></span></div>
-          <div class="wf"><label for="p-weight" data-i18n="f.weight">Load weight (t)</label><input type="number" id="p-weight" step="any" min="0.1" inputmode="decimal" aria-describedby="e-weight"><span class="err" id="e-weight"></span></div>
+          <div class="wf"><label for="p-weight" data-i18n="f.weight">Load weight (Tons)</label><input type="number" id="p-weight" step="any" min="0.1" inputmode="decimal" aria-describedby="e-weight"><span class="err" id="e-weight"></span></div>
         </div>
         <div class="two">
           <div class="wf"><label for="p-type" data-i18n="f.type">Truck type</label><select id="p-type"></select></div>
